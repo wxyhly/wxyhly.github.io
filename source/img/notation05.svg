@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="54.6" viewBox="0 0 100 42">
+  <title>Coxeter-Dynkin diagram for an n-dimensional regular polytope</title>
+  <g fill="none" stroke="#000" stroke-width="1">
+    <path d="M10 26H90"/>
+    <circle cx="10" cy="26" r="5"/>
+  </g>
+  <g fill="#000">
+    <circle cx="10" cy="26" r="3"/>
+    <circle cx="30" cy="26" r="3"/>
+    <circle cx="50" cy="26" r="3"/>
+    <circle cx="70" cy="26" r="3"/>
+    <circle cx="90" cy="26" r="3"/>
+  </g>
+  <g fill="#000" font-family="serif" font-size="8" text-anchor="middle">
+    <text x="20" y="15"><tspan font-style="italic">a</tspan><tspan font-size="5" baseline-shift="sub">1</tspan></text>
+    <text x="40" y="15"><tspan font-style="italic">a</tspan><tspan font-size="5" baseline-shift="sub">2</tspan></text>
+    <text x="60" y="15">...</text>
+    <text x="80" y="15"><tspan font-style="italic">a</tspan><tspan font-size="5" baseline-shift="sub">n</tspan></text>
+  </g>
+</svg>

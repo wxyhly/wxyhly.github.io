@@ -1,0 +1,3610 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="174.278mm"
+   height="424.90601mm"
+   viewBox="0 0 174.278 424.906"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="notation02.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.0812538"
+     inkscape:cx="337.10864"
+     inkscape:cy="1433.521"
+     inkscape:window-width="1280"
+     inkscape:window-height="730"
+     inkscape:window-x="-6"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g271" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="图层 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-14.658461,-20.336794)">
+    <text
+       xml:space="preserve"
+       style="font-size:6.35px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#0700ff;fill-opacity:0.302222;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="124.85891"
+       y="72.550316"
+       id="text38"
+       transform="rotate(0.1586464)"><tspan
+         sodipodi:role="line"
+         style="font-size:6.35px;fill:#0700ff;fill-opacity:0.302222;stroke:none;stroke-width:0.4"
+         x="124.85891"
+         y="72.550316"
+         id="tspan37">扩充截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:6.35px;fill:#0700ff;fill-opacity:0.302222;stroke:none;stroke-width:0.4"
+         x="124.85891"
+         y="81.105225"
+         id="tspan38">正五胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:6.35px;fill:#0700ff;fill-opacity:0.302222;stroke:none;stroke-width:0.4"
+         x="124.85891"
+         y="89.500214"
+         id="tspan39">（对偶）</tspan></text>
+    <g
+       id="g39"
+       transform="translate(3.7041668,-57.774602)">
+      <path
+         style="fill:none;stroke:#ff0000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+         d="m 154.39918,100.8462 -2.43068,2.43068 v -4.051144"
+         id="path3" />
+      <path
+         style="fill:none;stroke:#ff0000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+         d="m 119.20025,131.994 h -5.72387 l -3.25982,3.25982"
+         id="path4" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none"
+         d="M 154.39918,177.75373 V 96.795056 L 115.94042,135.25382 H 34.70171"
+         id="path1"
+         sodipodi:nodetypes="cccc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.4;stroke-linejoin:round"
+         d="M 154.39918,96.795056 34.70171,135.25382 154.39918,177.75373 115.94042,135.25382"
+         id="path2"
+         sodipodi:nodetypes="cccc" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="17.943705"
+       y="74.868523"
+       id="text4"><tspan
+         sodipodi:role="line"
+         id="tspan4"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="17.943705"
+         y="74.868523">正五胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="17.943705"
+         y="82.330727"
+         id="tspan5">（原始）</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="160.79536"
+       y="118.48246"
+       id="text7"><tspan
+         sodipodi:role="line"
+         id="tspan6"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="160.79536"
+         y="118.48246">正五胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="160.79536"
+         y="125.94466"
+         id="tspan7">（对偶）</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="109.97256"
+       y="75.704674"
+       id="text9"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="109.97256"
+         y="75.704674"
+         id="tspan9">截半</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="109.97256"
+         y="83.166878"
+         id="tspan10">正五胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="164.36139"
+       y="28.64912"
+       id="text12"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="164.36139"
+         y="28.64912"
+         id="tspan12">截半正五胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="164.36139"
+         y="36.111324"
+         id="tspan13">（对偶的截半）</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="83.083679"
+       y="75.399147"
+       id="text15"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="83.083679"
+         y="75.399147"
+         id="tspan15">截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="83.083679"
+         y="82.861351"
+         id="tspan16">正五胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="78.877892"
+       y="-169.31831"
+       id="text18"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="78.877892"
+         y="-169.31831"
+         id="tspan18">截角正五胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="78.877892"
+         y="-161.85611"
+         id="tspan19">(对偶的截角)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="52.550743"
+       y="137.23645"
+       id="text21"
+       transform="rotate(-45)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="52.550743"
+         y="137.23645"
+         id="tspan20">过截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="52.550743"
+         y="144.84081"
+         id="tspan21">正五胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="130.81151"
+       y="66.936005"
+       id="text23"
+       transform="rotate(19.502598)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="130.81151"
+         y="66.936005"
+         id="tspan23">扩充正五胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="79.242882"
+       y="84.645004"
+       id="text25"
+       transform="rotate(-18.326077)"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="79.242882"
+         y="84.645004"
+         id="tspan25">小斜方截半正五胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="86.220947"
+       y="92.020081"
+       id="text26"
+       transform="rotate(-18.326077)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="86.220947"
+         y="92.020081"
+         id="tspan26">大斜方截半</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="86.220947"
+         y="99.482285"
+         id="tspan27">正五胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="165.2207"
+       y="-38.646626"
+       id="text28"
+       transform="rotate(47.825999)"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="165.2207"
+         y="-38.646626"
+         id="tspan28">小斜方截半正五胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="165.2207"
+         y="-32.117195"
+         id="tspan29">（对偶的小斜方）</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="145.38011"
+       y="70.376831"
+       id="text31"
+       transform="rotate(-0.19459868)"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="145.38011"
+         y="70.376831"
+         id="tspan31">大斜方截</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="145.38011"
+         y="76.906265"
+         id="tspan33">半正五胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="145.38011"
+         y="83.435699"
+         id="tspan32">（对偶的 </tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="145.38011"
+         y="90.089516"
+         id="tspan34"> 大斜方）</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="137.0211"
+       y="48.691811"
+       id="text36"
+       transform="rotate(20.405081)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="137.0211"
+         y="48.691811"
+         id="tspan35">扩充截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="137.0211"
+         y="56.296169"
+         id="tspan36">正五胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:6.35px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#0700ff;fill-opacity:0.302222;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="142.00986"
+       y="188.18805"
+       id="text44"
+       transform="rotate(0.1586464)"><tspan
+         sodipodi:role="line"
+         style="font-size:6.35px;fill:#0700ff;fill-opacity:0.302222;stroke:none;stroke-width:0.4"
+         x="142.00986"
+         y="188.18805"
+         id="tspan42">扩充截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:6.35px;fill:#0700ff;fill-opacity:0.302222;stroke:none;stroke-width:0.4"
+         x="142.00986"
+         y="196.74297"
+         id="tspan44">正16胞体</tspan></text>
+    <g
+       id="g47"
+       transform="translate(3.7041668,45.259725)">
+      <path
+         style="fill:none;stroke:#ff0000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+         d="m 154.39918,100.8462 -2.43068,2.43068 v -4.051144"
+         id="path44" />
+      <path
+         style="fill:none;stroke:#ff0000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+         d="m 119.20025,131.994 h -5.72387 l -3.25982,3.25982"
+         id="path45" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none"
+         d="M 154.39918,177.75373 V 96.795056 L 115.94042,135.25382 H 34.70171"
+         id="path46"
+         sodipodi:nodetypes="cccc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.4;stroke-linejoin:round"
+         d="M 154.39918,96.795056 34.70171,135.25382 154.39918,177.75373 115.94042,135.25382"
+         id="path47"
+         sodipodi:nodetypes="cccc" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="20.693708"
+       y="187.37503"
+       id="text48"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="20.693708"
+         y="187.37503"
+         id="tspan48">超立方体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="146.12871"
+       y="228.85007"
+       id="text50"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="146.12871"
+         y="228.85007"
+         id="tspan50">正16胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="109.97256"
+       y="178.73895"
+       id="text52"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="109.97256"
+         y="178.73895"
+         id="tspan51">截半</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="109.97256"
+         y="186.20116"
+         id="tspan52">超立方体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="156.11139"
+       y="140.23894"
+       id="text54"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="156.11139"
+         y="140.23894"
+         id="tspan53">截半正16胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="156.11139"
+         y="147.29449"
+         id="tspan54" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="83.083679"
+       y="178.43343"
+       id="text56"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="83.083679"
+         y="178.43343"
+         id="tspan55">截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="83.083679"
+         y="185.89563"
+         id="tspan56">超立方体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="182.82884"
+       y="-160.76276"
+       id="text58"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="182.82884"
+         y="-160.76276"
+         id="tspan58">截角正16胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="-20.305521"
+       y="210.09271"
+       id="text60"
+       transform="rotate(-45)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="-20.305521"
+         y="210.09271"
+         id="tspan59">过截角超立方体/</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="-20.305521"
+         y="217.69707"
+         id="tspan60">过截角正16胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="165.20949"
+       y="164.05884"
+       id="text61"
+       transform="rotate(19.502598)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="165.20949"
+         y="164.05884"
+         id="tspan61">扩充超立方体/扩充正16胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="46.846367"
+       y="182.45374"
+       id="text62"
+       transform="rotate(-18.326077)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="46.846367"
+         y="182.45374"
+         id="tspan62">小斜方截半超立方体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="53.824432"
+       y="189.82881"
+       id="text64"
+       transform="rotate(-18.326077)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="53.824432"
+         y="189.82881"
+         id="tspan63">大斜方截半</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="53.824432"
+         y="197.29102"
+         id="tspan64">超立方体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="241.01546"
+       y="36.613953"
+       id="text66"
+       transform="rotate(47.825999)"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="241.01546"
+         y="36.613953"
+         id="tspan66">小斜方截半正16胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="144.3156"
+       y="177.51497"
+       id="text70"
+       transform="rotate(-0.19459868)"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="144.3156"
+         y="177.51497"
+         id="tspan67">大斜方截半</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="144.3156"
+         y="184.0444"
+         id="tspan70">正16胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="172.94453"
+       y="145.26083"
+       id="text72"
+       transform="rotate(20.405081)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="172.94453"
+         y="145.26083"
+         id="tspan71">扩充截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="172.94453"
+         y="152.86519"
+         id="tspan72">超立方体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:6.35px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#0700ff;fill-opacity:0.302222;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="124.53632"
+       y="287.1142"
+       id="text75"
+       transform="rotate(0.1586464)"><tspan
+         sodipodi:role="line"
+         style="font-size:6.35px;fill:#0700ff;fill-opacity:0.302222;stroke:none;stroke-width:0.4"
+         x="124.53632"
+         y="287.1142"
+         id="tspan73">扩充截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:6.35px;fill:#0700ff;fill-opacity:0.302222;stroke:none;stroke-width:0.4"
+         x="124.53632"
+         y="295.6691"
+         id="tspan74">正24胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:6.35px;fill:#0700ff;fill-opacity:0.302222;stroke:none;stroke-width:0.4"
+         x="124.53632"
+         y="304.06409"
+         id="tspan75">（对偶）</tspan></text>
+    <g
+       id="g78"
+       transform="translate(3.7041668,158.62088)">
+      <path
+         style="fill:none;stroke:#ff0000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+         d="m 154.39918,100.8462 -2.43068,2.43068 v -4.051144"
+         id="path75" />
+      <path
+         style="fill:none;stroke:#ff0000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+         d="m 119.20025,131.994 h -5.72387 l -3.25982,3.25982"
+         id="path76" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none"
+         d="M 154.39918,177.75373 V 96.795056 L 115.94042,135.25382 H 34.70171"
+         id="path77"
+         sodipodi:nodetypes="cccc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.4;stroke-linejoin:round"
+         d="M 154.39918,96.795056 34.70171,135.25382 154.39918,177.75373 115.94042,135.25382"
+         id="path78"
+         sodipodi:nodetypes="cccc" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="17.943705"
+       y="291.26401"
+       id="text79"><tspan
+         sodipodi:role="line"
+         id="tspan78"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="17.943705"
+         y="291.26401">正24胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="17.943705"
+         y="298.7262"
+         id="tspan79">（原始）</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="160.79536"
+       y="334.87793"
+       id="text81"><tspan
+         sodipodi:role="line"
+         id="tspan80"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="160.79536"
+         y="334.87793">正24胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="160.79536"
+         y="342.34012"
+         id="tspan81">（对偶）</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="109.97256"
+       y="292.10016"
+       id="text83"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="109.97256"
+         y="292.10016"
+         id="tspan82">截半</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="109.97256"
+         y="299.56235"
+         id="tspan83">正24胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="164.36139"
+       y="245.04459"
+       id="text85"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="164.36139"
+         y="245.04459"
+         id="tspan84">截半正24胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="164.36139"
+         y="252.50679"
+         id="tspan85">（对偶的截半）</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="83.083679"
+       y="291.79465"
+       id="text87"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="83.083679"
+         y="291.79465"
+         id="tspan86">截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="83.083679"
+         y="299.25684"
+         id="tspan87">正24胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="295.27338"
+       y="-169.31831"
+       id="text89"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="295.27338"
+         y="-169.31831"
+         id="tspan88">截角正24胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="295.27338"
+         y="-161.85611"
+         id="tspan89">(对偶的截角)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="-100.46395"
+       y="290.25116"
+       id="text91"
+       transform="rotate(-45)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="-100.46395"
+         y="290.25116"
+         id="tspan90">过截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="-100.46395"
+         y="297.85553"
+         id="tspan91">正24胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="203.05504"
+       y="270.91605"
+       id="text92"
+       transform="rotate(19.502598)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="203.05504"
+         y="270.91605"
+         id="tspan92">扩充正24胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="11.202845"
+       y="290.06543"
+       id="text93"
+       transform="rotate(-18.326077)"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="11.202846"
+         y="290.06543"
+         id="tspan93">小斜方截半正24胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="18.180904"
+       y="297.44052"
+       id="text95"
+       transform="rotate(-18.326077)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="18.180904"
+         y="297.44052"
+         id="tspan94">大斜方截半</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="18.180904"
+         y="304.90271"
+         id="tspan95">正24胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="325.59354"
+       y="106.63791"
+       id="text97"
+       transform="rotate(47.825999)"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="325.59354"
+         y="106.63791"
+         id="tspan96">小斜方截半正24胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="325.59354"
+         y="113.16734"
+         id="tspan97">（对偶的小斜方）</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="144.64514"
+       y="286.77106"
+       id="text101"
+       transform="rotate(-0.19459868)"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="144.64514"
+         y="286.77106"
+         id="tspan98">大斜方截</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="144.64514"
+         y="293.30048"
+         id="tspan99">半正24胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="144.64514"
+         y="299.82993"
+         id="tspan100">（对偶的 </tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="144.64514"
+         y="306.48373"
+         id="tspan101"> 大斜方）</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="212.46851"
+       y="251.50873"
+       id="text103"
+       transform="rotate(20.405081)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="212.46851"
+         y="251.50873"
+         id="tspan102">扩充截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="212.46851"
+         y="259.11307"
+         id="tspan103">正24胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#0700ff;fill-opacity:0.302222;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="144.43291"
+       y="401.16125"
+       id="text105"
+       transform="rotate(0.1586464)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0700ff;fill-opacity:0.302222;stroke:none;stroke-width:0.4"
+         x="144.43291"
+         y="401.16125"
+         id="tspan104">扩充截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0700ff;fill-opacity:0.302222;stroke:none;stroke-width:0.4"
+         x="144.43291"
+         y="408.76562"
+         id="tspan105">正600胞体</tspan></text>
+    <g
+       id="g108"
+       transform="translate(3.7041668,258.85)">
+      <path
+         style="fill:none;stroke:#ff0000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+         d="m 154.39918,100.8462 -2.43068,2.43068 v -4.051144"
+         id="path105" />
+      <path
+         style="fill:none;stroke:#ff0000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+         d="m 119.20025,131.994 h -5.72387 l -3.25982,3.25982"
+         id="path106" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none"
+         d="M 154.39918,177.75373 V 96.795056 L 115.94042,135.25382 H 34.70171"
+         id="path107"
+         sodipodi:nodetypes="cccc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.4;stroke-linejoin:round"
+         d="M 154.39918,96.795056 34.70171,135.25382 154.39918,177.75373 115.94042,135.25382"
+         id="path108"
+         sodipodi:nodetypes="cccc" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="20.693708"
+       y="400.9653"
+       id="text108"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="20.693708"
+         y="400.9653"
+         id="tspan108">正120胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="146.12871"
+       y="442.44034"
+       id="text109"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="146.12871"
+         y="442.44034"
+         id="tspan109">正600胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="109.97256"
+       y="392.32922"
+       id="text111"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="109.97256"
+         y="392.32922"
+         id="tspan110">截半</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="109.97256"
+         y="399.79141"
+         id="tspan111">正120胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="156.11139"
+       y="353.82919"
+       id="text113"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="156.11139"
+         y="353.82919"
+         id="tspan112">截半正600胞体</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#ff0000;stroke:none;stroke-width:0.4"
+         x="156.11139"
+         y="360.88474"
+         id="tspan113" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="83.083679"
+       y="392.02368"
+       id="text115"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="83.083679"
+         y="392.02368"
+         id="tspan114">截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="83.083679"
+         y="399.48587"
+         id="tspan115">正120胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="396.4191"
+       y="-160.76276"
+       id="text116"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="396.4191"
+         y="-160.76276"
+         id="tspan116">截角正600胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="-171.33672"
+       y="361.1239"
+       id="text118"
+       transform="rotate(-45)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="-171.33672"
+         y="361.1239"
+         id="tspan117">过截角超立方体/</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="-171.33672"
+         y="368.72827"
+         id="tspan118">过截角正600胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="236.51645"
+       y="365.39462"
+       id="text119"
+       transform="rotate(19.502598)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="236.51645"
+         y="365.39462"
+         id="tspan119">扩充正120胞体/扩充正600胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="-20.311655"
+       y="385.21136"
+       id="text120"
+       transform="rotate(-18.326077)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="-20.311655"
+         y="385.21136"
+         id="tspan120">小斜方截半正120胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="-13.333586"
+       y="392.58646"
+       id="text122"
+       transform="rotate(-18.326077)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="-13.333586"
+         y="392.58646"
+         id="tspan121">大斜方截半</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="-13.333586"
+         y="400.04865"
+         id="tspan122">超立方体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="401.83554"
+       y="180.95641"
+       id="text123"
+       transform="rotate(47.825999)"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#008000;stroke:none;stroke-width:0.4"
+         x="401.83554"
+         y="180.95641"
+         id="tspan123">小斜方截半正600胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="143.89682"
+       y="390.79944"
+       id="text125"
+       transform="rotate(-0.19459868)"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="143.89682"
+         y="390.79944"
+         id="tspan124">大斜方截半</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="143.89682"
+         y="397.32886"
+         id="tspan125">正600胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ff0000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="247.41396"
+       y="345.44839"
+       id="text127"
+       transform="rotate(20.405081)"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="247.41396"
+         y="345.44839"
+         id="tspan126">扩充截角</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#0000ff;stroke:none;stroke-width:0.4"
+         x="247.41396"
+         y="353.05276"
+         id="tspan127">正120胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#999999;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="73.000328"
+       y="38.426899"
+       id="text129"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#999999;stroke:none;stroke-width:0.4"
+         x="73.000328"
+         y="38.426899"
+         id="tspan129">扭棱正五胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#808000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="72.694771"
+       y="49.732452"
+       id="text130"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#808000;stroke:none;stroke-width:0.4"
+         x="72.694771"
+         y="49.732452"
+         id="tspan130">全截正五胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#b3b3b3;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="61.08366"
+       y="140.30322"
+       id="text131"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#b3b3b3;stroke:none;stroke-width:0.4"
+         x="61.08366"
+         y="140.30322"
+         id="tspan131">扭棱超立方体/扭棱正16胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#808000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="60.778103"
+       y="151.60878"
+       id="text132"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#808000;stroke:none;stroke-width:0.4"
+         x="60.778103"
+         y="151.60878"
+         id="tspan132">全截超立方体/全截正16胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="65.404869"
+       y="252.65463"
+       id="text133"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#000000;stroke:none;stroke-width:0.4"
+         x="65.404869"
+         y="252.65463"
+         id="tspan133">扭棱正24胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#808000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="65.099312"
+       y="263.9603"
+       id="text134"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#808000;stroke:none;stroke-width:0.4"
+         x="65.099312"
+         y="263.9603"
+         id="tspan134">全截正24胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#b3b3b3;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="61.08366"
+       y="355.14499"
+       id="text135"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#b3b3b3;stroke:none;stroke-width:0.4"
+         x="61.08366"
+         y="355.14499"
+         id="tspan135">扭棱正120胞体/扭棱正600胞体</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:5.64444px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#808000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-dasharray:none"
+       x="60.778103"
+       y="366.4505"
+       id="text136"><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;fill:#808000;stroke:none;stroke-width:0.4"
+         x="60.778103"
+         y="366.4505"
+         id="tspan136">全截正120胞体/全截正600胞体</tspan></text>
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="M 53.15846,36.672906 H 91.658459"
+       id="path136" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="M 26.700127,138.27294 H 96.950126"
+       id="path137"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="M 20.879294,353.11473 H 101.71263"
+       id="path138"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#008000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="m 127.1029,77.170127 17.72222,36.055553"
+       id="path139" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#008000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="M 173.54735,60.670126 162.24179,95.50346"
+       id="path140" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#008000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="m 172.93624,277.30901 -11.91667,33"
+       id="path141" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#008000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="m 126.49179,295.03123 18.94445,33.6111"
+       id="path142" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#ff0303;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.30222204"
+       d="m 160.60495,112.93309 21.46272,12.57102"
+       id="path144" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#ff0303;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="m 146.19426,23.402897 34.34035,11.65119"
+       id="path145" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#ff0303;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="m 144.96782,239.25652 36.79323,12.57102"
+       id="path146" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#ff0303;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="m 160.29834,328.78672 22.38254,12.26441"
+       id="path147" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#1503ff;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.30222204"
+       d="m 139.75545,65.408503 11.34458,24.52882"
+       id="path148" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#1503ff;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="m 114.92002,67.554774 19.00983,21.769329"
+       id="path149" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#1503ff;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="m 115.22663,283.10179 19.62305,16.25035"
+       id="path150" />
+    <path
+       style="fill:#b3b3b3;fill-opacity:0.302222;stroke:#1503ff;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="m 139.44884,281.87535 13.49085,25.14203"
+       id="path151" />
+    <rect
+       style="fill:none;fill-opacity:0.302222;stroke:#ff0303;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.30222204"
+       id="rect151"
+       width="41.392387"
+       height="11.9578"
+       x="134.54308"
+       y="131.94293" />
+    <rect
+       style="fill:none;fill-opacity:0.302222;stroke:#0d03ff;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.30222204"
+       id="rect152"
+       width="29.127975"
+       height="14.104072"
+       x="130.86375"
+       y="171.49565" />
+    <rect
+       style="fill:none;fill-opacity:0.302222;stroke:#007f0e;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       id="rect153"
+       width="49.692905"
+       height="7.8351488"
+       x="217.37115"
+       y="32.379459"
+       transform="rotate(47.407331)" />
+    <path
+       style="fill:none;fill-opacity:0.302222;stroke:#007f0e;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+       d="m 122.58527,181.61379 28.51476,40.77917"
+       id="path153" />
+    <path
+       style="fill:none;fill-opacity:0.302222;stroke:#ff0101;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.30222204"
+       d="m 136.68934,133.16937 36.79324,8.58509"
+       id="path154"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;fill-opacity:0.302222;stroke:#0704ff;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.30222204"
+       d="m 131.17036,171.80226 25.44865,11.65119"
+       id="path155" />
+    <g
+       id="g168">
+      <g
+         id="g159"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,10.901721,50.144993)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="path156"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use156"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use157"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use158"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path158" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="path159"
+         cx="25.393961"
+         cy="87.199303"
+         r="1.6177262" />
+      <g
+         id="g161"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(-0.62060945,0,0,0.62060945,194.55439,74.338814)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle159"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use159"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use160"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use161"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path161" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle161"
+         cx="-180.06213"
+         cy="111.39313"
+         r="1.6177262"
+         transform="scale(-1,1)" />
+      <g
+         id="g164"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(-0.62060945,0,0,0.62060945,128.25704,47.945555)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle162"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use162"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use163"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use164"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path164" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle164"
+         cx="-105.65339"
+         cy="84.99987"
+         r="1.6177262"
+         transform="scale(-1,1)" />
+      <g
+         id="g167"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,146.29666,2.953428)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle165"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use165"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use166"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use167"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path167" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle167"
+         cx="168.90031"
+         cy="40.007744"
+         r="1.6177262" />
+      <g
+         id="g170"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.41437434,-0.46200649,0.46200649,0.41437434,103.03289,38.804694)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle168"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use168"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use169"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use170"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path170" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle170"
+         cx="62.50985"
+         cy="139.66559"
+         r="1.6177262"
+         transform="rotate(-48.11102)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use171"
+         transform="translate(-2.700637,3.0110741)" />
+      <g
+         id="g174"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.58495447,0.20732671,-0.20732671,0.58495447,95.888975,69.436147)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle171"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use172"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use173"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use174"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path174" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle174"
+         cx="140.13528"
+         cy="70.438293"
+         r="1.6177262"
+         transform="rotate(19.515967)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use175"
+         transform="rotate(67.626987,74.800102,41.74365)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g161"
+         id="use176"
+         transform="rotate(90,188.67588,99.301521)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle161"
+         id="use177"
+         transform="rotate(90,188.67588,99.301521)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use177"
+         id="use178"
+         transform="translate(0,-4.0487456)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g164"
+         id="use179"
+         transform="translate(-26.458334)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle164"
+         id="use180"
+         transform="translate(-26.458334)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use181"
+         transform="translate(-4.0346663)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use182"
+         transform="translate(-17.685588,-31.686678)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use183"
+         transform="translate(-17.685588,-31.686678)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use181"
+         id="use184"
+         transform="translate(-17.685588,-31.686678)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use185"
+         transform="translate(8.0745634)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use186"
+         transform="translate(8.0745634)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use187"
+         transform="rotate(48.543538,87.227262,150.90396)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use188"
+         transform="rotate(48.543538,87.227262,150.90396)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use190"
+         transform="rotate(48.543538,39.211932,163.62434)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use192"
+         transform="rotate(-20.244827,-14.439234,-6.3145842)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use181"
+         id="use194"
+         transform="rotate(-20.244827,-14.439234,-6.3145842)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use196"
+         transform="rotate(-20.244827,61.423599,-94.302777)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use182"
+         id="use197"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use198"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use199"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use186"
+         id="use201"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use182"
+         id="use202"
+         transform="translate(81.375654,24.599406)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use203"
+         transform="translate(81.375654,24.599406)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use185"
+         id="use205"
+         transform="translate(81.375654,24.599406)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use186"
+         id="use206"
+         transform="translate(81.375654,24.599406)" />
+      <g
+         id="g209"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.57862876,0.2243766,-0.2243766,0.57862876,105.36519,53.18162)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle206"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use207"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use208"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use209"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path209" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle209"
+         cx="144.02403"
+         cy="48.515156"
+         r="1.6177262"
+         transform="rotate(21.194947)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use210"
+         transform="rotate(69.305967,92.144649,40.761563)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use210"
+         id="use211"
+         transform="translate(3.6916003,1.4373478)" />
+      <g
+         id="g214"
+         style="opacity:0.5;stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,104.31757,37.737701)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle211"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use212"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use213"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use214"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path214" />
+      </g>
+      <circle
+         style="opacity:0.5;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle214"
+         cx="118.80981"
+         cy="74.792007"
+         r="1.6177262" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle214"
+         id="use215"
+         transform="translate(8.0590438)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use215"
+         id="use216"
+         transform="translate(4.1117897)" />
+    </g>
+    <g
+       id="g271"
+       transform="translate(0,103.18749)">
+      <g
+         id="g219"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,10.901721,50.144993)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle216"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use217"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use218"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use219"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path219" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle219"
+         cx="25.393961"
+         cy="87.199303"
+         r="1.6177262" />
+      <g
+         id="g222"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(-0.62060945,0,0,0.62060945,188.36257,80.825483)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle220"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use220"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use221"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use222"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path222" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle222"
+         cx="-173.87032"
+         cy="117.8798"
+         r="1.6177262"
+         transform="scale(-1,1)" />
+      <g
+         id="g225"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(-0.62060945,0,0,0.62060945,132.3739,47.430948)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle223"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use223"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use224"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use225"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path225" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle225"
+         cx="-109.77025"
+         cy="84.48526"
+         r="1.6177262"
+         transform="scale(-1,1)" />
+      <g
+         id="g228"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,146.29666,2.953428)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle226"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use226"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use227"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use228"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path228" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle228"
+         cx="168.90031"
+         cy="40.007744"
+         r="1.6177262" />
+      <g
+         id="g231"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.41437434,-0.46200649,0.46200649,0.41437434,89.6531,44.208071)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle229"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use229"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use230"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use231"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path231" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle231"
+         cx="49.553818"
+         cy="133.31291"
+         r="1.6177262"
+         transform="rotate(-48.11102)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use232"
+         transform="translate(-16.080427,8.4144508)" />
+      <g
+         id="g235"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.58495447,0.20732671,-0.20732671,0.58495447,95.888975,69.436147)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle232"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use233"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use234"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use235"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path235" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle235"
+         cx="140.13528"
+         cy="70.438293"
+         r="1.6177262"
+         transform="rotate(19.515967)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use236"
+         transform="rotate(67.626987,74.800102,41.74365)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g161"
+         id="use237"
+         transform="rotate(90,185.50092,96.126525)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle161"
+         id="use238"
+         transform="rotate(90,185.50092,96.126525)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use177"
+         id="use239"
+         transform="translate(-6.3500003,-4.0487456)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g164"
+         id="use240"
+         transform="translate(-26.458334)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle164"
+         id="use241"
+         transform="translate(-26.458334)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use242"
+         transform="translate(-4.0346663)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use243"
+         transform="translate(-17.685588,-31.686678)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use244"
+         transform="translate(-17.685588,-31.686678)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use181"
+         id="use245"
+         transform="translate(-17.685588,-31.686678)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use246"
+         transform="translate(8.0745634)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use247"
+         transform="translate(8.0745634)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use248"
+         transform="rotate(48.543538,87.227262,150.90396)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use249"
+         transform="rotate(48.543538,87.227262,150.90396)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use250"
+         transform="rotate(48.543538,39.211932,163.62434)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use251"
+         transform="rotate(-20.244827,-14.439234,-6.3145842)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use181"
+         id="use252"
+         transform="rotate(-20.244827,-14.439234,-6.3145842)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use253"
+         transform="rotate(-20.244827,61.423599,-94.302777)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use182"
+         id="use254"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use255"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use256"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use186"
+         id="use257"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use182"
+         id="use258"
+         transform="translate(80.31732,21.953571)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use259"
+         transform="translate(80.31732,21.953571)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use185"
+         id="use260"
+         transform="translate(80.31732,21.953571)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use186"
+         id="use261"
+         transform="translate(80.31732,21.953571)" />
+      <g
+         id="g264"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.57862876,0.2243766,-0.2243766,0.57862876,102.27755,52.409709)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle261"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use262"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use263"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use264"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path264" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle264"
+         cx="140.86617"
+         cy="48.911774"
+         r="1.6177262"
+         transform="rotate(21.194947)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use265"
+         transform="rotate(69.305967,91.159196,38.142132)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use210"
+         id="use266"
+         transform="translate(0.60395649,0.66543685)" />
+      <g
+         id="g269"
+         style="opacity:0.5;stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,120.86355,50.649307)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle266"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use267"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use268"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use269"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path269" />
+      </g>
+      <circle
+         style="opacity:0.5;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle269"
+         cx="135.35579"
+         cy="87.703613"
+         r="1.6177262" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle214"
+         id="use270"
+         transform="translate(24.605028,12.911606)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use215"
+         id="use271"
+         transform="translate(20.657774,12.911606)" />
+      <text
+         xml:space="preserve"
+         style="font-size:2.82222px;writing-mode:lr-tb;direction:ltr;opacity:1;fill:#000000;fill-opacity:1;stroke:#b3b3b3;stroke-width:0.583946;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         x="26.5236"
+         y="90.164566"
+         id="text271"><tspan
+           sodipodi:role="line"
+           id="tspan271"
+           style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0"
+           x="26.5236"
+           y="90.164566">4</tspan></text>
+      <use
+         x="0"
+         y="0"
+         xlink:href="#text271"
+         id="use272"
+         transform="translate(31.940848,-33.827119)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use272"
+         id="use273"
+         transform="translate(17.479441,32.092761)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use273"
+         id="use274"
+         transform="translate(30.398895,-1.2691155)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use274"
+         id="use275"
+         transform="translate(32.047214,-9.4248058)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use275"
+         id="use276"
+         transform="translate(24.381446,43.359905)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use276"
+         id="use277"
+         transform="translate(-1.000894,-78.413816)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use277"
+         id="use278"
+         transform="rotate(90,148.31642,65.764141)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use278"
+         id="use279"
+         transform="rotate(-70.641177,156.02772,145.3591)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use279"
+         id="use280"
+         transform="translate(5.2694813,-17.554662)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use279"
+         id="use281"
+         transform="rotate(30,134.75478,161.44717)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use281"
+         id="use282"
+         transform="rotate(-70.057427,79.44012,92.12156)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use282"
+         id="use283"
+         transform="translate(3.4034008,16.166154)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use283"
+         id="use284"
+         transform="rotate(-20.527735,100.26143,1.6722298)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use273"
+         id="use435"
+         transform="translate(60.870909,-2.201338)"
+         style="opacity:0.5" />
+    </g>
+    <g
+       id="g354"
+       transform="translate(-200.00001)">
+      <g
+         id="g287"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,210.90215,367.11596)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle284"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use285"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use286"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use287"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path287" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle287"
+         cx="225.39439"
+         cy="404.17026"
+         r="1.6177262" />
+      <g
+         id="g290"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(-0.62060945,0,0,0.62060945,388.363,397.79645)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle288"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use288"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use289"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use290"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path290" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle290"
+         cx="-373.87076"
+         cy="434.85077"
+         r="1.6177262"
+         transform="scale(-1,1)" />
+      <g
+         id="g293"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(-0.62060945,0,0,0.62060945,332.37433,364.40192)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle291"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use291"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use292"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use293"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path293" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle293"
+         cx="-309.77069"
+         cy="401.45624"
+         r="1.6177262"
+         transform="scale(-1,1)" />
+      <g
+         id="g296"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,346.29709,319.9244)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle294"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use294"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use295"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use296"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path296" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle296"
+         cx="368.90076"
+         cy="356.9787"
+         r="1.6177262" />
+      <g
+         id="g299"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.41437434,-0.46200649,0.46200649,0.41437434,289.65353,361.17904)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle297"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use297"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use298"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use299"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path299" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle299"
+         cx="-52.873878"
+         cy="493.83939"
+         r="1.6177262"
+         transform="rotate(-48.11102)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use300"
+         transform="translate(183.92,325.38542)" />
+      <g
+         id="g303"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.58495447,0.20732671,-0.20732671,0.58495447,295.8894,386.40712)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle300"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use301"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use302"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use303"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path303" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle303"
+         cx="434.53574"
+         cy="302.38474"
+         r="1.6177262"
+         transform="rotate(19.515967)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use304"
+         transform="rotate(67.626987,-61.821907,349.5316)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g161"
+         id="use305"
+         transform="rotate(90,127.01565,354.61223)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle161"
+         id="use306"
+         transform="rotate(90,127.01565,354.61223)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use177"
+         id="use307"
+         transform="translate(193.65043,312.92222)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g164"
+         id="use308"
+         transform="translate(173.5421,316.97097)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle164"
+         id="use309"
+         transform="translate(173.5421,316.97097)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use310"
+         transform="translate(195.96576,316.97097)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use311"
+         transform="translate(182.31484,285.28429)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use312"
+         transform="translate(182.31484,285.28429)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use181"
+         id="use313"
+         transform="translate(182.31484,285.28429)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use314"
+         transform="translate(208.07499,316.97097)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use315"
+         transform="translate(208.07499,316.97097)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use316"
+         transform="rotate(48.543538,-164.2406,531.15665)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use317"
+         transform="rotate(48.543538,-164.2406,531.15665)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use318"
+         transform="rotate(48.543538,-212.25593,543.87703)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use319"
+         transform="rotate(-20.244827,973.28187,-407.95787)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use181"
+         id="use320"
+         transform="rotate(-20.244827,973.28187,-407.95787)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use321"
+         transform="rotate(-20.244827,1049.1447,-495.94606)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use182"
+         id="use322"
+         transform="rotate(-19.372721,1141.9774,-507.58787)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use323"
+         transform="rotate(-19.372721,1141.9774,-507.58787)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use324"
+         transform="rotate(-19.372721,1141.9774,-507.58787)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use186"
+         id="use325"
+         transform="rotate(-19.372721,1141.9774,-507.58787)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use182"
+         id="use326"
+         transform="translate(281.37608,338.39536)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use327"
+         transform="translate(281.37608,338.39536)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use185"
+         id="use328"
+         transform="translate(281.37608,338.39536)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use186"
+         id="use329"
+         transform="translate(281.37608,338.39536)" />
+      <g
+         id="g332"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.57862876,0.2243766,-0.2243766,0.57862876,302.27798,369.38068)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle329"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use330"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use331"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use332"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path332" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle332"
+         cx="441.93613"
+         cy="272.13284"
+         r="1.6177262"
+         transform="rotate(21.194947)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use333"
+         transform="rotate(69.305967,-38.12447,341.29978)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use210"
+         id="use334"
+         transform="translate(200.60439,317.63641)" />
+      <g
+         id="g337"
+         style="opacity:0.5;stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,323.39392,366.15422)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle334"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use335"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use336"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use337"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path337" />
+      </g>
+      <circle
+         style="opacity:0.5;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle337"
+         cx="337.88617"
+         cy="403.20853"
+         r="1.6177262" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle214"
+         id="use338"
+         transform="translate(227.13539,328.41652)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use215"
+         id="use339"
+         transform="translate(223.18814,328.41652)" />
+      <text
+         xml:space="preserve"
+         style="font-size:2.82222px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:#b3b3b3;stroke-width:0.583946;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         x="226.52403"
+         y="407.13553"
+         id="text339"><tspan
+           sodipodi:role="line"
+           id="tspan339"
+           style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0"
+           x="226.52403"
+           y="407.13553">5</tspan></text>
+      <use
+         x="0"
+         y="0"
+         xlink:href="#text339"
+         id="use352"
+         transform="translate(49.563056,-1.4826555)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use352"
+         id="use353"
+         transform="translate(-17.65361,-31.746827)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use353"
+         id="use354"
+         transform="translate(47.91694,30.70838)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#text339"
+         id="use355"
+         transform="translate(136.20872,26.750202)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#text339"
+         id="use356"
+         transform="rotate(90,304.32752,474.38639)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use352"
+         id="use357"
+         transform="translate(86.029124,-49.432927)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use352"
+         id="use358"
+         transform="rotate(-45,262.57738,328.91956)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use352"
+         id="use359"
+         transform="rotate(-17.805737,154.93191,302.49535)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use352"
+         id="use360"
+         transform="rotate(-17.805737,208.31439,298.85479)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use352"
+         id="use361"
+         transform="rotate(24.627621,284.58103,470.61746)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use352"
+         id="use362"
+         transform="rotate(24.627621,241.93595,468.12404)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use352"
+         id="use363"
+         transform="rotate(46.990925,287.45913,469.96324)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#text339"
+         id="use364"
+         transform="translate(113.31761,-12.396911)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#text339"
+         id="use365"
+         transform="translate(112.77686,-0.43280867)"
+         style="opacity:0.5" />
+    </g>
+    <g
+       id="g433"
+       transform="translate(0,215.90007)">
+      <g
+         id="g368"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,10.901721,50.144993)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle365"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use366"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use367"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use368"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path368" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle368"
+         cx="25.393961"
+         cy="87.199303"
+         r="1.6177262" />
+      <g
+         id="g371"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(-0.62060945,0,0,0.62060945,188.36257,80.825483)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle369"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use369"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use370"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use371"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path371" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle371"
+         cx="-173.87032"
+         cy="117.8798"
+         r="1.6177262"
+         transform="scale(-1,1)" />
+      <g
+         id="g374"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(-0.62060945,0,0,0.62060945,132.3739,47.430948)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle372"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use372"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use373"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use374"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path374" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle374"
+         cx="-109.77025"
+         cy="84.48526"
+         r="1.6177262"
+         transform="scale(-1,1)" />
+      <g
+         id="g377"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,146.29666,2.953428)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle375"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use375"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use376"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use377"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path377" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle377"
+         cx="168.90031"
+         cy="40.007744"
+         r="1.6177262" />
+      <g
+         id="g380"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.41437434,-0.46200649,0.46200649,0.41437434,89.6531,44.208071)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle378"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use378"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use379"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use380"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path380" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle380"
+         cx="49.553818"
+         cy="133.31291"
+         r="1.6177262"
+         transform="rotate(-48.11102)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use381"
+         transform="translate(-16.080427,8.4144508)" />
+      <g
+         id="g384"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.58495447,0.20732671,-0.20732671,0.58495447,95.888975,69.436147)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle381"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use382"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use383"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use384"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path384" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle384"
+         cx="140.13528"
+         cy="70.438293"
+         r="1.6177262"
+         transform="rotate(19.515967)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use385"
+         transform="rotate(67.626987,74.800102,41.74365)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g161"
+         id="use386"
+         transform="rotate(90,185.50092,96.126525)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle161"
+         id="use387"
+         transform="rotate(90,185.50092,96.126525)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use177"
+         id="use388"
+         transform="translate(-6.3500003,-4.0487456)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g164"
+         id="use389"
+         transform="translate(-26.458334)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle164"
+         id="use390"
+         transform="translate(-26.458334)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use391"
+         transform="translate(-4.0346663)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use392"
+         transform="translate(-17.685588,-31.686678)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use393"
+         transform="translate(-17.685588,-31.686678)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use181"
+         id="use394"
+         transform="translate(-17.685588,-31.686678)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use395"
+         transform="translate(8.0745634)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use396"
+         transform="translate(8.0745634)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use397"
+         transform="rotate(48.543538,87.227262,150.90396)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use180"
+         id="use398"
+         transform="rotate(48.543538,87.227262,150.90396)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use399"
+         transform="rotate(48.543538,39.211932,163.62434)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use179"
+         id="use400"
+         transform="rotate(-20.244827,-14.439234,-6.3145842)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use181"
+         id="use401"
+         transform="rotate(-20.244827,-14.439234,-6.3145842)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use402"
+         transform="rotate(-20.244827,61.423599,-94.302777)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use182"
+         id="use403"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use404"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use184"
+         id="use405"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use186"
+         id="use406"
+         transform="rotate(-19.372721,113.46812,-80.208273)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use182"
+         id="use407"
+         transform="translate(81.375654,24.599406)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use183"
+         id="use408"
+         transform="translate(81.375654,24.599406)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use185"
+         id="use409"
+         transform="translate(81.375654,24.599406)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use186"
+         id="use410"
+         transform="translate(81.375654,24.599406)" />
+      <g
+         id="g413"
+         style="stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.57862876,0.2243766,-0.2243766,0.57862876,102.27755,52.409709)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle410"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use411"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use412"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use413"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path413" />
+      </g>
+      <circle
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle413"
+         cx="140.86617"
+         cy="48.911774"
+         r="1.6177262"
+         transform="rotate(21.194947)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle170"
+         id="use414"
+         transform="rotate(69.305967,91.159196,38.142132)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use210"
+         id="use415"
+         transform="translate(0.60395649,0.66543685)" />
+      <g
+         id="g418"
+         style="opacity:0.5;stroke-width:0.7;stroke-dasharray:none"
+         transform="matrix(0.62060945,0,0,0.62060945,104.31757,37.737701)">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.302222"
+           id="circle415"
+           cx="23.352694"
+           cy="59.651237"
+           r="1.6753592" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use416"
+           transform="translate(6.5253093)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use417"
+           transform="translate(13.050619)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <use
+           x="0"
+           y="0"
+           xlink:href="#path156"
+           id="use418"
+           transform="translate(19.575928)"
+           style="stroke-width:0.7;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 23.121255,59.656238 H 42.780976"
+           id="path418" />
+      </g>
+      <circle
+         style="opacity:0.5;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.362403;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         id="circle418"
+         cx="118.80981"
+         cy="74.792007"
+         r="1.6177262" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#circle214"
+         id="use419"
+         transform="translate(8.0590438)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use215"
+         id="use420"
+         transform="translate(4.1117897)" />
+      <text
+         xml:space="preserve"
+         style="font-size:2.82222px;writing-mode:lr-tb;direction:ltr;opacity:1;fill:#000000;fill-opacity:1;stroke:#b3b3b3;stroke-width:0.583946;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         x="30.615601"
+         y="90.164566"
+         id="text420"><tspan
+           sodipodi:role="line"
+           id="tspan420"
+           style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0"
+           x="30.615601"
+           y="90.164566">4</tspan></text>
+      <use
+         x="0"
+         y="0"
+         xlink:href="#text271"
+         id="use421"
+         transform="translate(36.03285,-33.827119)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use272"
+         id="use422"
+         transform="translate(22.10061,31.668768)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use273"
+         id="use423"
+         transform="translate(35.020064,-1.2691155)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use274"
+         id="use424"
+         transform="translate(37.486803,-6.7789723)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use275"
+         id="use425"
+         transform="translate(28.197378,43.359905)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use276"
+         id="use426"
+         transform="translate(2.956369,-78.131154)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use277"
+         id="use427"
+         transform="rotate(90,144.00583,65.552145)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use278"
+         id="use428"
+         transform="rotate(-70.641177,158.42179,143.46028)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use279"
+         id="use429"
+         transform="translate(8.9440826,-15.576031)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use279"
+         id="use430"
+         transform="rotate(30,129.78691,169.27952)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use281"
+         id="use431"
+         transform="rotate(-70.057427,79.44012,92.12156)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use282"
+         id="use432"
+         transform="translate(3.4034008,16.166154)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use283"
+         id="use433"
+         transform="rotate(-20.527735,100.26143,1.6722298)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#use273"
+         id="use434"
+         transform="translate(47.457176,-10.73828)"
+         style="opacity:0.5" />
+    </g>
+  </g>
+</svg>

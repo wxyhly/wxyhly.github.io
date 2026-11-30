@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="80" viewBox="10 0 44 40">
+  <title>5-demicube Coxeter-Dynkin diagram</title>
+  <g fill="none" stroke="#000" stroke-width="0.8">
+    <path d="M13.6 20H26.8 M26.8 20H40 M40 20L44.305 12.5435 M40 20L46.6 31.4315"/>
+  </g>
+  <g fill="#000">
+    <circle cx="13.6" cy="20" r="2.7"/>
+    <circle cx="26.8" cy="20" r="2.7"/>
+    <circle cx="40" cy="20" r="2.7"/>
+    <circle cx="46.6" cy="8.5685" r="2.7"/>
+    <circle cx="46.6" cy="31.4315" r="2.7"/>
+  </g>
+  <circle cx="46.6" cy="8.5685" r="4.59" fill="none" stroke="#000" stroke-width="0.8"/>
+</svg>

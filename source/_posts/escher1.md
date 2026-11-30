@@ -33,13 +33,13 @@ index_img: /img/josleys1.jpg
 你可呢会说这个模型这么丑，居然周围的图案都拉长了，没有保角性。但其实它是有保角性的！只不过这里的角是闵可夫斯基空间中的**双曲角**！双曲角你可能不知道是啥，但双曲函数我想应该不陌生吧。
 当我们用广角镜头调整角度看整个双曲面。直到一个特殊的角度时，整个双曲面看上去就是一个圆了。即从一点投影（类似球极投影的北极点）：
 ![josleys网站上的讲座视频截图](/img/josleys3.jpg)
-![共形圆盘模型](http://www.josleys.com/htmlgalleries/Escher_hyp/Escher_circle_limit_4.jpg)
+![共形圆盘模型](/img/josleys/Escher_circle_limit_4.jpg)
 注意与球极投影一样，投影是**保角（共形）**的，但这个投影“吞并”了反映闵可夫斯基空间的特殊方向，所以得到的圆盘中的角不再是双曲角，所以我们才能能明显看到角度相等。但投影会改变图形的大小，也就是说其实这些图形的大小都是一样的，只不过投影让我们看到越接近圆盘的边缘物体看起来的大小越小。（想想生活中的透视投影：近大远小）所以这个单位圆盘其实是一个无限大的世界！这不难理解，因为它是双曲面的投影，而后者就是无限大的；而球面几何则是一个有限的封闭空间上的几何。它们的本质都是一种弯曲的空间。
 以后我们就研究这个圆盘中的几何学。这个空间中的直线是与圆盘正交的圆弧，可以看出过一点能作无穷条直线与之平行。![来源：英文维基百科](/img/wikimedia/Poincare_disc_hyperbolic_parallel_lines.png)
 ### 双曲房间
 一个单独的一无所有的空间是没意思的，不能可视化这个空间。所以我们可以用镶嵌（密铺）的方法，用多边形密铺整个双曲空间。**平铺的结果**就是你看到的埃舍尔的画。当然这个世界的多边形的边都是双曲空间中的直线段，即圆弧。
-《维度》制作人之一josleys网站上的一篇文章《[Hyperbolic Chamber](http://www.josleys.com/article_show.php?id=83)》给了一种可视化双曲空间的生物在他们的世界里看到的情景：把多边形的边换成镜子（镜子当然是圆弧的），然后人站在里面就可以近似地体验弯曲的双曲空间了。![图片来自www.josleys.com](http://www.josleys.com/articles/hyperbolic/Hyperbolic04C.png)
-![图片来自www.josleys.com](http://www.josleys.com/articles/hyperbolic/Hyperbolic02C.jpg)
+《维度》制作人之一josleys网站上的一篇文章《[Hyperbolic Chamber](http://www.josleys.com/article_show.php?id=83)》给了一种可视化双曲空间的生物在他们的世界里看到的情景：把多边形的边换成镜子（镜子当然是圆弧的），然后人站在里面就可以近似地体验弯曲的双曲空间了。![图片来自www.josleys.com](/img/josleys/Hyperbolic04C.png)
+![图片来自www.josleys.com](/img/josleys/Hyperbolic02C.jpg)
 当然，有二维的双曲空间就自然有三维的、四维的……三维的双曲镶嵌可视化也能用这种房间。更多图片请访问[josleys的文章](http://www.josleys.com/article_show.php?id=83)。
 双曲空间和球面空间都是有常曲率的，所以没有缩放不变性，因此除了全等，你找不到两个相似的三角形。
 看到这里我们大概会有种疑惑，那就是到底有几种正多边形双曲镶嵌？如果我们要构造一个镶嵌满足：n边形、每个顶点发出p条边，则必须要有：
@@ -63,7 +63,7 @@ $$\frac{1}{n}+\frac{1}{p}<\frac{1}{2}$$
 - 通过莫比乌斯变换可以把单位圆内部变换到半平面（可以想成过极点的圆变成了直线），得到半平面模型。
 - 反双曲正切函数变换可以将单位圆盘变成一个无限长的带子，叫带状世界：$$B(z)=\frac{4}{\pi}\mathrm{arctanh}(z)=\frac{2}{\pi}\ln\left(\frac{1+z}{1-z}\right).$$
 
-![图片来自images.math.cnrs.fr - by josleys](http://images.math.cnrs.fr/IMG/jpg/Strip01.jpg)
+![图片来自images.math.cnrs.fr - by josleys](/img/josleys/Strip01.jpg)
 - 最后是在带状世界的基础上再做一个指数变换，我们就能得到圆环，叫环形世界。有部科幻小说就叫《环形世界》。$$A(z)=\mathrm{e}^{\Large\frac{i2\pi(z+i)}{kP}}$$
 其中参数P是带状世界水平方向的周期，所以给定了一个镶嵌带状世界的的周期是一个固定值，如果选其他值会导致环出现一个断层接不起来，这也导致环形世界的等距变换少了一个自由度。参数整数k可自行调节，是环一圈出现带状世界的周期数，k越大，周期越多，环越细。
 
