@@ -7,6 +7,7 @@ tags:
   - 几何
   - 数学
 categories: 四维空间系列
+excerpt: 高维几何图形相当丰富，有很多可以通过符号来系统化描述，让我们以各种系统记号为线索来深入了解它们，甚至尝试理解一些五维几何图形。
 ---
 
 <!--en title: Various Shape Notations -->
