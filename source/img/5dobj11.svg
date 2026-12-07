@@ -6,7 +6,7 @@
    sodipodi:docname="5dobj11.svg"
    width="224.34052"
    height="219.65561"
-   inkscape:version="1.1.2 (b8e25be833, 2022-02-05)"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -54,18 +54,20 @@
      lock-margins="true"
      inkscape:zoom="1.6119136"
      inkscape:cx="147.3404"
-     inkscape:cy="123.14556"
-     inkscape:window-width="1440"
-     inkscape:window-height="838"
+     inkscape:cy="123.45575"
+     inkscape:window-width="1280"
+     inkscape:window-height="730"
      inkscape:window-x="-6"
      inkscape:window-y="-6"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg1356" />
+     inkscape:current-layer="svg1356"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1" />
   <!-- 立方体框架连线 -->
   <!-- 8 个顶点的小画布和文字 -->
   <!-- 1. 圆柱柱柱 -->
   <g
-     transform="translate(59.711458,147.87143)"
+     transform="translate(59.711458,137.87143)"
      id="g1312">
     <text
        x="0"
@@ -74,11 +76,19 @@
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
-       id="text1310">球柱柱</text>
+       id="text1310"><tspan
+         sodipodi:role="line"
+         id="tspan5"
+         x="0"
+         y="60">球柱柱</tspan><tspan
+         sodipodi:role="line"
+         id="tspan6"
+         x="0"
+         y="77.5">Cubspherinder</tspan></text>
   </g>
   <!-- 2. 圆柱柱锥 -->
   <g
-     transform="translate(169.71146,147.87143)"
+     transform="translate(169.71146,137.87143)"
      id="g1318">
     <text
        x="0"
@@ -87,11 +97,19 @@
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
-       id="text1316">球锥柱</text>
+       id="text1316"><tspan
+         sodipodi:role="line"
+         id="tspan7"
+         x="0"
+         y="60">球锥柱</tspan><tspan
+         sodipodi:role="line"
+         id="tspan8"
+         x="0"
+         y="77.8526">Sphoninder</tspan></text>
   </g>
   <!-- 3. 圆柱锥柱 -->
   <g
-     transform="translate(169.71146,35.871432)"
+     transform="translate(169.71146,27.871432)"
      id="g1324">
     <text
        x="0"
@@ -100,11 +118,19 @@
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
-       id="text1322">球锥锥</text>
+       id="text1322"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         x="0"
+         y="60">球锥锥</tspan><tspan
+         sodipodi:role="line"
+         id="tspan4"
+         x="0"
+         y="77.8526">Disphone</tspan></text>
   </g>
   <!-- 4. 圆柱锥锥 -->
   <g
-     transform="translate(59.711458,35.871432)"
+     transform="translate(59.711458,27.871432)"
      id="g1330">
     <text
        x="0"
@@ -113,7 +139,15 @@
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
-       id="text1328">球柱锥</text>
+       id="text1328"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         x="0"
+         y="60">球柱锥</tspan><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         x="0"
+         y="77.8526">Spherindrone</tspan></text>
   </g>
   <!-- 5. 圆锥柱柱 -->
   <!-- 6. 圆锥柱锥 -->
@@ -203,7 +237,7 @@
   </g>
   <g
      id="g19790"
-     transform="matrix(1.323273,0,0,1.323273,-165.10583,-828.62466)"
+     transform="matrix(1.323273,0,0,1.323273,-165.10583,-830.62466)"
      style="stroke-width:0.755702;stroke-miterlimit:4;stroke-dasharray:none">
     <ellipse
        style="fill:none;stroke:#000000;stroke-width:0.755702;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none"
@@ -249,12 +283,12 @@
   </g>
   <path
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-     d="m 38.678049,20.855092 53.428049,19.91181 -55.287909,24.72511"
+     d="m 38.678049,18.855092 53.428049,19.91181 -55.287909,24.72511"
      id="path19792"
      sodipodi:nodetypes="ccc" />
   <path
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-     d="M 64.165743,72.312472 92.782078,40.766902 65.517691,14.403822"
+     d="M 64.165743,70.312472 92.782078,38.766902 65.517691,12.403822"
      id="path19794"
      sodipodi:nodetypes="ccc" />
   <use

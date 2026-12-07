@@ -6,7 +6,7 @@
    sodipodi:docname="5dobj10.svg"
    width="711"
    height="541"
-   inkscape:version="1.1.2 (b8e25be833, 2022-02-05)"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -52,15 +52,17 @@
      fit-margin-right="10"
      fit-margin-bottom="10"
      lock-margins="true"
-     inkscape:zoom="0.90276042"
-     inkscape:cx="346.1605"
-     inkscape:cy="298.52882"
-     inkscape:window-width="1440"
-     inkscape:window-height="838"
+     inkscape:zoom="0.87021903"
+     inkscape:cx="276.3672"
+     inkscape:cy="262.003"
+     inkscape:window-width="1280"
+     inkscape:window-height="730"
      inkscape:window-x="-6"
      inkscape:window-y="-6"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg1356" />
+     inkscape:current-layer="svg1356"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1" />
   <!-- 立方体框架连线 -->
   <g
      stroke="#999999"
@@ -173,13 +175,21 @@
        id="rect1308" />
     <text
        x="0"
-       y="60"
+       y="52"
        text-anchor="middle"
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
        id="text1310"
-       style="font-size:20px">圆柱柱柱</text>
+       style="font-size:20px"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         x="0"
+         y="52">圆柱柱柱</tspan><tspan
+         sodipodi:role="line"
+         x="0"
+         y="77.503708"
+         id="tspan21">tesserinder</tspan></text>
   </g>
   <!-- 2. 圆柱柱锥 -->
   <g
@@ -196,13 +206,21 @@
        id="rect1314" />
     <text
        x="0"
-       y="60"
+       y="52"
        text-anchor="middle"
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
        id="text1316"
-       style="font-size:20px">圆柱柱锥</text>
+       style="font-size:20px"><tspan
+         sodipodi:role="line"
+         id="tspan5"
+         x="0"
+         y="52">圆柱柱锥</tspan><tspan
+         sodipodi:role="line"
+         id="tspan6"
+         x="0"
+         y="77.503708">cubindrone</tspan></text>
   </g>
   <!-- 3. 圆柱锥柱 -->
   <g
@@ -219,13 +237,21 @@
        id="rect1320" />
     <text
        x="0"
-       y="60"
+       y="48"
        text-anchor="middle"
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
        id="text1322"
-       style="font-size:20px">圆柱锥锥</text>
+       style="font-size:20px"><tspan
+         sodipodi:role="line"
+         id="tspan7"
+         x="0"
+         y="48">圆柱锥锥</tspan><tspan
+         sodipodi:role="line"
+         id="tspan8"
+         x="0"
+         y="73.503708">dicylindrone</tspan></text>
   </g>
   <!-- 4. 圆柱锥锥 -->
   <g
@@ -242,13 +268,21 @@
        id="rect1326" />
     <text
        x="0"
-       y="60"
+       y="50"
        text-anchor="middle"
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
        id="text1328"
-       style="font-size:20px">圆柱锥柱</text>
+       style="font-size:20px"><tspan
+         sodipodi:role="line"
+         id="tspan9"
+         x="0"
+         y="50">圆柱锥柱</tspan><tspan
+         sodipodi:role="line"
+         x="0"
+         y="75.503708"
+         id="tspan23">cylindroninder</tspan></text>
   </g>
   <!-- 5. 圆锥柱柱 -->
   <g
@@ -265,13 +299,21 @@
        id="rect1332" />
     <text
        x="0"
-       y="60"
+       y="48"
        text-anchor="middle"
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
        id="text1334"
-       style="font-size:20px">圆锥柱柱</text>
+       style="font-size:20px"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         x="0"
+         y="48">圆锥柱柱</tspan><tspan
+         sodipodi:role="line"
+         x="0"
+         y="73.503708"
+         id="tspan20">cubconinder</tspan></text>
   </g>
   <!-- 6. 圆锥柱锥 -->
   <g
@@ -288,13 +330,21 @@
        id="rect1338" />
     <text
        x="0"
-       y="60"
+       y="52"
        text-anchor="middle"
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
        id="text1340"
-       style="font-size:20px">圆锥柱锥</text>
+       style="font-size:20px"><tspan
+         sodipodi:role="line"
+         id="tspan13"
+         x="0"
+         y="52">圆锥柱锥</tspan><tspan
+         sodipodi:role="line"
+         id="tspan14"
+         x="0"
+         y="77.503708">conindrone</tspan></text>
   </g>
   <!-- 7. 圆锥锥柱 -->
   <g
@@ -311,13 +361,21 @@
        id="rect1344" />
     <text
        x="0"
-       y="60"
+       y="52"
        text-anchor="middle"
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
        id="text1346"
-       style="font-size:20px">圆锥锥锥</text>
+       style="font-size:20px"><tspan
+         sodipodi:role="line"
+         id="tspan15"
+         x="0"
+         y="52">圆锥锥锥</tspan><tspan
+         sodipodi:role="line"
+         id="tspan16"
+         x="0"
+         y="77.503708">tricone</tspan></text>
   </g>
   <!-- 8. 圆锥锥锥 -->
   <g
@@ -334,13 +392,21 @@
        id="rect1350" />
     <text
        x="0"
-       y="60"
+       y="44"
        text-anchor="middle"
        font-family="sans-serif"
        font-size="14px"
        fill="#333333"
        id="text1352"
-       style="font-size:20px">圆锥锥柱</text>
+       style="font-size:20px"><tspan
+         sodipodi:role="line"
+         id="tspan11"
+         x="0"
+         y="44">圆锥锥柱</tspan><tspan
+         sodipodi:role="line"
+         x="0"
+         y="69.503708"
+         id="tspan24">diconinder</tspan></text>
   </g>
   <g
      id="g18906"
@@ -451,7 +517,7 @@
   </g>
   <g
      id="g18850"
-     transform="matrix(1.4816846,0,0,1.4816846,-395.81778,-233.35115)"
+     transform="matrix(1.4816846,0,0,1.4816846,-395.81778,-235.35115)"
      style="stroke-width:1.01236;stroke-miterlimit:4;stroke-dasharray:none">
     <use
        x="0"
@@ -589,7 +655,7 @@
   </g>
   <g
      id="g18888"
-     transform="matrix(1.2570378,0,0,1.2570378,-232.96332,-110.74533)"
+     transform="matrix(1.2570378,0,0,1.2570378,-232.96332,-120.74533)"
      style="stroke-width:1.19328;stroke-miterlimit:4;stroke-dasharray:none">
     <g
        id="g16733"
@@ -659,7 +725,7 @@
   </g>
   <g
      id="g18843"
-     transform="matrix(1.4620774,0,0,1.4620774,-473.83103,-170.26841)"
+     transform="matrix(1.4620774,0,0,1.4620774,-473.83103,-174.26841)"
      style="stroke-width:1.02594;stroke-miterlimit:4;stroke-dasharray:none">
     <use
        x="0"
@@ -740,7 +806,7 @@
   </g>
   <g
      id="g18837"
-     transform="matrix(1.3406617,0,0,1.3406617,-380.32842,-42.214839)"
+     transform="matrix(1.3406617,0,0,1.3406617,-380.32842,-46.214839)"
      style="stroke-width:1.11885;stroke-miterlimit:4;stroke-dasharray:none">
     <ellipse
        style="fill:none;stroke:#000000;stroke-width:1.11885;stroke-linecap:round;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none"
